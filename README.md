@@ -1,2 +1,13 @@
-# homework-releases
-方格批改（cn.zuoyeben.coach）Android APK 公开下载仓库（仅发布 Release 安装包，不含源码）
+# 方格批改 · Android 安装包发布仓库
+
+本仓库仅用于公开发布 **方格批改**（`cn.zuoyeben.coach`）的 Android 安装包（APK）与版本校验信息，不包含项目源码。
+
+## 下载安装包
+
+请前往 [Releases 页面](https://github.com/Elizebeths/homework-releases/releases) 查看已公开发布的版本说明、SHA-256 校验值并下载对应的 `.apk` 安装包。
+
+## 安装说明
+
+- 支持 Android 8.0 及以上系统，建议将系统 WebView 更新至最新版本。
+- 应用采用本地优先存储（无账号体系、无云同步），卸载或清除应用数据会丢失本机班级、照片与批改记录；更新版本前请留意对应 Release 中的兼容性说明。
+- 试用版使用本地测试签名；不同构建环境之间的测试签名不保证互通，若提示签名不一致请勿直接卸载旧版，避免丢失本地数据。
